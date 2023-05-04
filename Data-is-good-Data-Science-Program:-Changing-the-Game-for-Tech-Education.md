@@ -8,7 +8,7 @@ One of the strengths of the program is its emphasis on real-world projects. Stud
 
 The program also provides career support, with dedicated career coaches and a network of alumni who can provide guidance and mentorship. Students receive interview preparation, resume building, and networking opportunities to help them land their dream job in the data science field.
 
-Dataisgood's Data Science Program is changing the game for tech education, providing a comprehensive, practical curriculum that prepares students for success in the data science industry. With a job guarantee, practical experience, and career support, this program offers a unique and valuable opportunity for anyone looking to break into the field of data science. To Read more about Dataisgood reviews https://dataisgood.com/dataisgood-reviews/
+Dataisgood's Data Science Program is changing the game for tech education, providing a comprehensive, practical curriculum that prepares students for success in the data science industry. With a job guarantee, practical experience, and career support, this program offers a unique and valuable opportunity for anyone looking to break into the field of data science. To Read more  Dataisgood reviews https://dataisgood.com/dataisgood-reviews/
 
 
 
